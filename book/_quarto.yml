@@ -67,6 +67,7 @@ book:
     - appendices/spreadsheet-functions.qmd
     - appendices/glossary.qmd
     - appendices/writing-math.qmd
+    - appendices/derivatives.qmd
 
 bibliography: references.bib
 csl: assets/chicago-author-date.csl

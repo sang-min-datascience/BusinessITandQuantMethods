@@ -1,0 +1,127 @@
+# A look ahead: derivatives {#sec-derivatives}
+
+::: {.callout-important appearance="simple"}
+## Optional, not examined
+This appendix is for the curious. It is not part of the quizzes or the exam. Read it if you want to see where the mathematics of this block leads, especially if you plan to take economics or finance courses later. About 20 minutes.
+:::
+
+In Session 3 you found Loop Cycles' best volume with the vertex formula: $q = 42.5$ bikes. That trick works for parabolas, and only for parabolas. Economists and finance people use a tool that works for almost any function: the **derivative**. This appendix shows the idea, using the example you already know.
+
+## What one more bike adds
+
+The profit function from Session 3 is
+
+$$P(q) = -2q^2 + 170q - 2600$$
+
+What does **one more bike** add to the profit? Compare neighbouring volumes:
+
+| Volume | Profit | Profit with one more bike | Change |
+|:------:|-------:|--------:|-------:|
+| 40 | 1,000 | 1,008 | +8 |
+| 42 | 1,012 | 1,012 | 0 |
+| 50 | 900 | 868 | −32 |
+
+At 40 bikes, one more bike still adds profit. At 50 bikes, it costs profit: the price cut needed to sell it is larger than what it brings in. Around 42 bikes, one more bike changes almost nothing. That is the maximum.
+
+This "what does one more unit add?" question is called **marginal thinking**, and it is everywhere in economics: marginal cost, marginal revenue, marginal profit, marginal utility.
+
+## The slope at a single point
+
+Each "Change" in the table is the slope of a line between two points of the curve, exactly the slope formula from @sec-linear-functions:
+
+$$\frac{P(q + h) - P(q)}{h} \qquad \text{with } h = 1$$
+
+Now make the step $h$ smaller. At $q = 30$:
+
+| Step $h$ | Slope between $q = 30$ and $q = 30 + h$ |
+|:-----:|------:|
+| 1 | 48 |
+| 0.1 | 49.8 |
+| 0.01 | 49.98 |
+
+The slopes approach **50**. This number is the slope of the curve **at** $q = 30$: the slope of the line that just touches the curve there, the **tangent line**. It is called the **derivative** of $P$ at 30 and written $P'(30) = 50$. In words: at 30 bikes, one more bike adds about €50 of profit.
+
+![The profit curve with two tangent lines. At 30 bikes the tangent rises with slope 50; at 42.5 bikes it is flat, with slope 0: the maximum.](figures/tangent.svg){#fig-tangent fig-alt="A downward-opening parabola for profit. At 30 bikes a dashed tangent line touches the curve and rises with slope 50. At 42.5 bikes a dashed horizontal tangent line touches the top of the curve, slope 0."}
+
+@fig-tangent shows the key idea: **at a maximum or a minimum, the tangent is flat**, so the derivative is zero.
+
+## A few rules
+
+You do not have to shrink $h$ every time. For the functions in this book, four rules are enough:
+
+| Rule | Function | Derivative | Example |
+|------------------|:-----------:|:-------------:|--------------------------|
+| Constant | $c$ | $0$ | $(2600)' = 0$ |
+| Power | $x^n$ | $n\,x^{n-1}$ | $(q^2)' = 2q$ |
+| Constant factor | $c \cdot f(x)$ | $c \cdot f'(x)$ | $(-2q^2)' = -4q$ |
+| Sum | $f(x) + g(x)$ | $f'(x) + g'(x)$ | see below |
+
+A fixed cost does not change when you sell one more bike, so its derivative is 0. That is the business meaning of the first rule.
+
+Apply the rules to the profit function term by term:
+
+$$P'(q) = -4q + 170$$
+
+Check: $P'(30) = -120 + 170 = 50$, as in the table above.
+
+## Finding the maximum
+
+Set the derivative to zero and solve, which is a linear equation from Session 2:
+
+$$
+\begin{aligned}
+-4q + 170 &= 0\\
+q &= 42.5
+\end{aligned}
+$$
+
+The same answer as the vertex formula, and no surprise: the vertex formula $-\frac{b}{2a}$ is exactly what you get when you set the derivative of $a x^2 + b x + c$ to zero. The difference is that the derivative also works for functions that are not parabolas.
+
+## Marginal revenue equals marginal cost
+
+Take the derivatives of revenue and cost separately:
+
+$$
+\begin{aligned}
+R(q) &= 430q - 2q^2, & R'(q) &= 430 - 4q\\
+C(q) &= 2600 + 260q, & C'(q) &= 260
+\end{aligned}
+$$
+
+$R'(q)$ is the **marginal revenue**, $C'(q)$ the **marginal cost**.
+
+The marginal cost of a linear cost function is just the variable cost $v$: each extra bike costs €260. Profit is highest where one more bike brings in exactly as much as it costs:
+
+$$
+\begin{aligned}
+R'(q) &= C'(q)\\
+430 - 4q &= 260\\
+q &= 42.5
+\end{aligned}
+$$
+
+"Marginal revenue equals marginal cost" is one of the most famous sentences in economics. You now know where it comes from.
+
+## Where you will meet derivatives again
+
+- **Microeconomics:** marginal cost, marginal revenue, price elasticity of demand.
+- **Finance:** how sensitive a bond's price is to a change in interest rates.
+- **Statistics and data analysis:** fitting a line through data, as in regression, means finding the line with the smallest total error. That minimum is found with derivatives.
+
+If you want to go further, @maybart2025 teaches derivatives for business with Excel, and part III of @gundlach2024 covers them in German.
+
+::: {.callout-tip}
+## Check yourself
+
+1. A cost function is $C(q) = 500 + 12q + 0.1q^2$. What is the marginal cost at $q = 50$?
+
+   ::: {.hidden-solution}
+   $C'(q) = 12 + 0.2q$, so $C'(50) = 12 + 10 = 22$ euros: the 51st unit costs about €22.
+   :::
+
+2. The stall from the Session 3 catch-up sheet has profit $P(q) = -0.1q^2 + 16q - 200$. Find the best volume with the derivative.
+
+   ::: {.hidden-solution}
+   $P'(q) = -0.2q + 16 = 0$ gives $q = 80$, the same as with the vertex formula.
+   :::
+:::

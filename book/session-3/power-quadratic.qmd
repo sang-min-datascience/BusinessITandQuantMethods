@@ -71,6 +71,8 @@ $$
 
 Loop Cycles cannot sell half a bike, so it compares 42 and 43 bikes: $P(42) = P(43) = 1012$ euros. Either volume is best, at a price of about $430 - 2 \cdot 42.5 = 345$ euros. This is the €1,012.50 that Session 2 called "the best Loop Cycles can do in this model".
 
+Curious how economists find such a maximum when the function is not a parabola? The optional @sec-derivatives gives you a first look at derivatives, using exactly this example.
+
 ::: {.callout-note}
 ## Worked example: maximum revenue is not maximum profit
 Revenue in the same model is $R(q) = q \cdot p(q) = 430q - 2q^2$. Its vertex is at $q = -\frac{430}{2 \cdot (-2)} = 107.5$ bikes, with revenue of €23,112.50 at a price of €215.
