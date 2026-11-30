@@ -80,6 +80,8 @@ But at €215, every bike sells below its cost of €260. The revenue would be i
 
 ::: {.voice}
 I see the revenue-versus-profit confusion more often than you would think, and not only among students. "We grew sales by 30 %!" is a great headline. Whether it was a good year is a different question.
+
+A recent example makes the point in very large numbers. When Anthropic, the company behind Claude, which helped me write this book, filed for its stock market listing in October 2026, it reported revenue of \$16.3 billion for the first half of 2026, fourteen times as much as a year earlier. In the same six months it made an operating loss of \$0.7 billion and a net loss of \$80.7 billion. Most of that net loss is an accounting effect: as the company's value rose, so did the value of its convertible notes, and that increase counts as a loss on paper [@anthropic2026s1, Summary Consolidated Financial and Other Data]. Record revenue and a record loss in the same half-year.
 :::
 
 ::: {.callout-tip}
