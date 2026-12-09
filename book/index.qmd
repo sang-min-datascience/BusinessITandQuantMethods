@@ -51,9 +51,9 @@ Remember that the exam is on paper and without AI. If an AI solved the problem f
 | Where | What you find there |
 |-----------------|----------------------------------------------------------|
 | **This book**   | Explanations, videos, worked examples, your business case, practice with solutions, catch-up sheets |
-| **Moodle**      | The entry quizzes (they count for your cheat sheet), announcements, the forum, the syllabus |
+| **Moodle**      | The entry quizzes (they count for your cheat sheet), and the forum for announcements and questions |
 
-Start with [Start here](start-here.qmd), which explains how each chapter is built and what the coloured boxes mean.
+The [syllabus](syllabus.qmd) links to all of it. Then read [Start here](start-here.qmd), which explains how each chapter is built and what the coloured boxes mean.
 
 ::: {.callout-note appearance="simple"}
 ## A living book

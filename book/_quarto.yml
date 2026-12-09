@@ -16,9 +16,10 @@ book:
     collapse-level: 1
   page-footer:
     left: "IBL103 · Technische Hochschule Mittelhessen"
-    right: "Questions? Use the Moodle forum."
+    right: "Questions? Use the [Moodle forum](moodle:forum)."
   chapters:
     - index.qmd
+    - syllabus.qmd
     - start-here.qmd
     - part: "Session 1: Numbers that run a business"
       chapters:
@@ -76,6 +77,26 @@ link-citations: true
 filters:
   - assets/filters/sheet.lua
   - assets/filters/panopto.lua
+  - assets/filters/moodle.lua
+
+# ---- Moodle links and dates (one place for the whole book) ----
+# Paste the address from your browser when the activity is open in Moodle.
+# While a value still contains "ID", the book shows "link coming soon"
+# instead of a broken link. In the text, write [Entry quiz 1](moodle:quiz1).
+# moodle/make_hub.py reads the same values for the Moodle front page.
+moodle:
+  course:  "https://moodle.thm.de/course/view.php?id=COURSE-ID"
+  forum:   "https://moodle.thm.de/mod/forum/view.php?id=FORUM-ID"
+  quiz1:   "https://moodle.thm.de/mod/quiz/view.php?id=QUIZ1-ID"
+  quiz2:   "https://moodle.thm.de/mod/quiz/view.php?id=QUIZ2-ID"
+  quiz3:   "https://moodle.thm.de/mod/quiz/view.php?id=QUIZ3-ID"
+  quiz4:   "https://moodle.thm.de/mod/quiz/view.php?id=QUIZ4-ID"
+  book:    "https://sang-min-datascience.github.io/businessitandquantmethods/"
+  # Session dates as students should read them, e.g. "Mon 12 Oct, 09:00–12:00"
+  session1: "date to be announced"
+  session2: "date to be announced"
+  session3: "date to be announced"
+  session4: "date to be announced"
 
 # Set this once your Panopto server name is known, e.g. "thm.cloud.panopto.eu"
 panopto-host: "YOUR-PANOPTO-HOST"
