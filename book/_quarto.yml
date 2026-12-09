@@ -91,7 +91,7 @@ moodle:
   quiz2:   "https://moodle.thm.de/mod/quiz/view.php?id=QUIZ2-ID"
   quiz3:   "https://moodle.thm.de/mod/quiz/view.php?id=QUIZ3-ID"
   quiz4:   "https://moodle.thm.de/mod/quiz/view.php?id=QUIZ4-ID"
-  book:    "https://sang-min-datascience.github.io/businessitandquantmethods/"
+  book:    "https://sang-min-datascience.github.io/BusinessITandQuantMethods/"
   # Session dates as students should read them, e.g. "Mon 12 Oct, 09:00–12:00"
   session1: "date to be announced"
   session2: "date to be announced"
