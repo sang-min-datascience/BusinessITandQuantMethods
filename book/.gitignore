@@ -7,3 +7,8 @@
 public/
 
 /.quarto/
+
+# Quiz question bank with answers: keep out of the public repo
+moodle/question-bank/
+moodle/make_bank.py
+moodle/README.md

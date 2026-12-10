@@ -35,7 +35,7 @@ All Moodle addresses and session dates live in one place: the `moodle:` part of 
 
 ## Moodle quizzes
 
-`moodle/entry-quiz-1-sample.xml` is a sample of 4 calculated questions (Moodle XML) to test the import: Question bank > Import > Moodle XML format. `moodle/make_quiz.py` generates it.
+The question bank for the four entry quizzes (Moodle XML, with answers and its generator `make_bank.py`) is **not** in this public repository, so students cannot look up the answers. It lives in the project files under `ibl103/course-book/moodle/`; `.gitignore` keeps it out of git if you copy it into `book/moodle/`.
 
 ## Not public
 
