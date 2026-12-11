@@ -18,7 +18,7 @@ After this session you can:
 
 - [ ] Work through the chapters of this session: @sec-equations to @sec-quadratic (about 75 minutes, videos included).
 - [ ] Try the questions in @sec-s2-practice (about 20 minutes).
-- [ ] Take **Entry quiz 2** on Moodle before the deadline.
+- [ ] Take [**Entry quiz 2**](moodle:quiz2) on Moodle before the session starts ({{< meta moodle.session2 >}}).
 
 **If you want more explanation or practice** (optional), the same topics are covered in @olivier2023, sec. 2.5, pp. 46–56, and sec. 5.2, pp. 157–164, and in @stitz2013, sec. 2.3, pp. 188–207; also in @mazur2021, sec. 2.1–2.5, pp. 167–270. In German: @gundlach2024, sec. 1.3, pp. 21–22.
 

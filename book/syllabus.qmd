@@ -1,0 +1,71 @@
+# Syllabus and links {.unnumbered #sec-syllabus}
+
+Everything for the mathematics block of IBL103 in one place. Bookmark this page: it links to the book, the Moodle forum and the four entry quizzes.
+
+::: {.hub}
+[**Forum**<br>Announcements and your questions](moodle:forum)
+
+[**Course book**<br>Start with Session 1](session-1/index.qmd)
+
+[**Entry quizzes**<br>One before each session](#sec-schedule)
+:::
+
+## Where to find what
+
+| You want to… | Go to |
+|--------------------------------------|----------------------------------------------|
+| read about a topic, watch the videos, practise with solutions | this book: one part per session, see the [schedule](#sec-schedule) |
+| ask a question, or read announcements | the [Moodle forum](moodle:forum) |
+| take an entry quiz (they count for your cheat sheet) | Moodle, linked in the [schedule](#sec-schedule) and on each session's overview page |
+| catch up after missing the preparation | the catch-up sheet, the last chapter of each session |
+| look up a formula or a spreadsheet function | the [formula sheet](appendices/formula-sheet.qmd) and [spreadsheet functions](appendices/spreadsheet-functions.qmd) |
+| translate a German term | the [glossary](appendices/glossary.qmd) |
+
+::: {.voice}
+Please ask your questions in the forum rather than by email. If you wonder about something, someone else does too, and in the forum everybody gets the answer. No question is too small: "I don't get step 3 of the VAT example" is a perfect forum post.
+:::
+
+## Schedule {#sec-schedule}
+
+The block has four sessions of 180 minutes at the start of term. Before each session, work through its part of the book (about 1.5 to 2 hours) and take its entry quiz on Moodle. Each quiz closes when its session starts.
+
+| Session | Topics | Prepare |
+|--------------|--------------------------------|--------------|
+| **Session 1**<br>{{< meta moodle.session1 >}} | Numbers that run a business: arithmetic, fractions, percentages, powers and roots, binomial formulas | [Read Session 1](session-1/index.qmd)<br>[Entry quiz 1](moodle:quiz1) |
+| **Session 2**<br>{{< meta moodle.session2 >}} | Equations: linear and quadratic, break-even, target prices | [Read Session 2](session-2/index.qmd)<br>[Entry quiz 2](moodle:quiz2) |
+| **Session 3**<br>{{< meta moodle.session3 >}} | Functions: linear, power, quadratic, exponential and logarithmic; cost, revenue and profit | [Read Session 3](session-3/index.qmd)<br>[Entry quiz 3](moodle:quiz3) |
+| **Session 4**<br>{{< meta moodle.session4 >}} | Money over time: interest, present value, annuities and loans, depreciation | [Read Session 4](session-4/index.qmd)<br>[Entry quiz 4](moodle:quiz4) |
+
+: {tbl-colwidths="[24,46,30]"}
+
+Each session's overview page has the checklist for before class, the plan for the 180 minutes in class, and the reading in other books if you want more.
+
+## What you will be able to do
+
+After the four sessions you can:
+
+1. calculate confidently with fractions, percentages, powers and roots, and simplify algebraic expressions;
+2. turn a business question into a linear or quadratic equation, solve it, and check whether the answer makes sense;
+3. describe linear, power, exponential and logarithmic functions by formula, table and graph, and explain what slope, intercept and growth rate mean for a business;
+4. calculate compound interest, present and future values, depreciation and loan repayments, and use them to compare options;
+5. work through problems in a team, explain your reasoning, and check a result a second way (an estimate, a graph or a spreadsheet).
+
+## How the sessions work
+
+**Before class.** Read the session's chapters and watch the videos inside them, try the practice questions, and take the entry quiz. You can try a quiz as often as you like before it closes; your best attempt counts.
+
+**In class.** You work in a fixed group of 4 to 5 students on problem sets while I move between the groups. A session starts with the quiz questions most people found hard and ends with a few groups presenting and one short exit question. Your group also runs a small business of its own through all four sessions; [Start here](start-here.qmd) explains how.
+
+**If you could not prepare.** Come anyway and tell me. Start with the session's catch-up sheet and then join your group for the second problem set. There is no penalty.
+
+## Assessment and your cheat sheet
+
+This block is examined in the module's written exam (up to 90 minutes), where it makes up about one third of the tasks. The exam tasks look like the problem sets: a short business situation that you turn into a calculation, an equation or a function, and then solve. The exam is on paper and without AI or code.
+
+**Earn a cheat sheet.** If you pass at least 3 of the 4 entry quizzes, you may bring one handwritten A4 page (one side) to the exam. The pass mark is shown in each quiz on Moodle. Apart from the cheat sheet, the quizzes and exit questions do not count towards your grade; they show you and me what needs more practice.
+
+## Getting help
+
+- **In class:** ask me or your group; I am with the groups for most of each session.
+- **Online:** post in the [Moodle forum](moodle:forum). Found a mistake in the book? Post it there too.
+- **The book:** worked examples, "Check yourself" questions with solutions, and the [reading list](references.qmd) with free open textbooks.

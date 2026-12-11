@@ -18,7 +18,7 @@ After this session you can:
 
 - [ ] Work through the chapters of this session: @sec-arithmetic to @sec-binomial (about 75 minutes, videos included).
 - [ ] Try the questions in @sec-s1-practice (about 20 minutes).
-- [ ] Take **Entry quiz 1** on Moodle before the deadline.
+- [ ] Take [**Entry quiz 1**](moodle:quiz1) on Moodle before the session starts ({{< meta moodle.session1 >}}).
 
 **If you want more explanation or practice** (optional), the same topics are covered in @olivier2023, sec. 2.1–2.4, pp. 11–45, and also in @olivier2023, sec. 3.1, pp. 66–76 and @mazur2021, sec. 1.3 and 1.5–1.6, pp. 53–74 and 95–146. In German: @gundlach2024, sec. 1.1–1.2, pp. 13–20.
 

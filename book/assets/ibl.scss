@@ -166,3 +166,18 @@ mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; max-width:
 
 /* Phones: inline formulas slightly smaller so long ones fit */
 @media (max-width: 600px) { mjx-container:not([display]) { font-size: 95% !important; } }
+
+/* ---------- Syllabus: quick-link cards (syllabus.qmd) ---------- */
+.hub { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0.8rem; margin: 1.2rem 0 1.6rem; }
+.hub p { margin: 0; }
+.hub a, .hub .moodle-pending {
+  display: block; height: 100%; padding: 0.9rem 1.1rem; border-radius: 8px;
+  background: #fff; border: 1px solid #DCD6C8; border-left: 6px solid $teal;
+  color: $ink; text-decoration: none; line-height: 1.35;
+}
+.hub a:hover { background: lighten($teal, 52%); }
+.hub a strong, .hub .moodle-pending strong { color: $navy; font-size: 1.15rem; }
+.hub p:nth-child(2) a { border-left-color: $navy; }
+.hub p:nth-child(3) a { border-left-color: $amber; }
+.hub .moodle-pending em { display: block; font-size: 0.85rem; color: #6B6B6B; margin-top: 0.2rem; }
+.moodle-pending { color: #6B6B6B; }

@@ -27,9 +27,15 @@ Course book for the mathematics block of IBL103. Students read it on the web (Gi
 | Goals / business case | `::: {.goals}` and `::: {.business}`; the first line is the box title. |
 | Citations | Keys in `references.bib`, written as `@olivier2023, sec. 2.1–2.4, pp. 11–45` so the wording matches the syllabus. |
 
+## Moodle links and the course front page
+
+All Moodle addresses and session dates live in one place: the `moodle:` part of `_quarto.yml`. Open an activity in Moodle (the forum, a quiz), copy the address from the browser, and paste it over the placeholder. In the book, link to them as `[Entry quiz 1](moodle:quiz1)` or `[forum](moodle:forum)`; `assets/filters/moodle.lua` fills in the address, or shows "link coming soon" while the placeholder is still there. The page `syllabus.qmd` collects all links.
+
+`moodle/make_hub.py` builds `moodle/course-front-page.html` from the same values: a block with the forum, syllabus and book as three cards and a table of the four sessions with their book part and quiz. Run `python book/moodle/make_hub.py` after changing a link, then paste the file into a **Text and media area** at the top of the Moodle course (use the editor's HTML source view). `course-front-page-preview.html` shows how it looks.
+
 ## Moodle quizzes
 
-`moodle/entry-quiz-1-sample.xml` is a sample of 4 calculated questions (Moodle XML) to test the import: Question bank > Import > Moodle XML format. `moodle/make_quiz.py` generates it.
+The question bank for the four entry quizzes (Moodle XML, with answers and its generator `make_bank.py`) is **not** in this public repository, so students cannot look up the answers. It lives in the project files under `ibl103/course-book/moodle/`; `.gitignore` keeps it out of git if you copy it into `book/moodle/`.
 
 ## Not public
 

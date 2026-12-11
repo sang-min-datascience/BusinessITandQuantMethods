@@ -19,7 +19,7 @@ After this session you can:
 
 - [ ] Work through the chapters of this session: @sec-interest to @sec-depreciation (about 80 minutes, videos included).
 - [ ] Try the questions in @sec-s4-practice (about 20 minutes).
-- [ ] Take **Entry quiz 4** on Moodle before the deadline.
+- [ ] Take [**Entry quiz 4**](moodle:quiz4) on Moodle before the session starts ({{< meta moodle.session4 >}}).
 
 **If you want more explanation or practice** (optional), the same topics are covered in @olivier2023, sec. 9.1–9.3, pp. 337–366, and sec. 11.1–11.4, pp. 443–483; also @olivier2023, sec. 13.3, pp. 576–585, and sec. 15.1, pp. 654–666 and @mazur2021, ch. 9, pp. 841–926. In German: @gundlach2024, ch. 9, pp. 141–164 or @cramer2015, ch. 4, pp. 53–69.
 
